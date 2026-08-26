@@ -1,0 +1,43 @@
+=====================================================
+              RANKING DE PREDICCIONES                
+=====================================================
+
+Nombre: Jorge Gómez Sierra | Puntos: 19,00
+Nombre: David Nieto López | Puntos: 18,00
+Nombre: Arthur Pitick | Puntos: 18,00
+Nombre: Jiaji Shi | Puntos: 13,00
+Nombre: Mario Clemente | Puntos: 12,00
+Nombre: Marco Polo Company | Puntos: 12,00
+Nombre: Patxi Griffiths | Puntos: 9,00
+Nombre: Unai Pérez Díaz | Puntos: 6,00
+Nombre: Omar De Las Heras Sánchez | Puntos: 4,00
+Nombre: Adam Benlacheheb | Puntos: 4,00
+Nombre: Daniel Peñalver Mares | Puntos: 3,00
+Nombre: Asier Martín Poves | Puntos: 3,00
+Nombre: Cameron Griffiths | Puntos: 2,00
+Nombre: Biel Salmons Gonzalez | Puntos: 0,00
+Nombre: Antonio José Piñero Ruíz | Puntos: 0,00
+Nombre: Elena Filiberto Chamorro | Puntos: 0,00
+Nombre: Teo García Moreno | Puntos: -2,00
+Nombre: David Sánchez Peris | Puntos: -2,00
+Nombre: Javi Paterna Torró | Puntos: -3,00
+Nombre: Leny De Pablo Hosty | Puntos: -3,00
+Nombre: Arnau López García | Puntos: -3,00
+Nombre: Pau Tamarit Montalt | Puntos: -3,00
+Nombre: Lía Medina | Puntos: -3,00
+Nombre: Elies Qin Lloret Garcia | Puntos: -3,00
+Nombre: Darío Piñero Riquelme | Puntos: -4,00
+Nombre: Víctor Martín Sola | Puntos: -4,00
+Nombre: Arabel•la Puig Villacorta | Puntos: -4,00
+Nombre: Kyryl Semenov | Puntos: -4,00
+Nombre: Paula Escamilla Carrasco | Puntos: -4,00
+Nombre: Nuria Soria García | Puntos: -5,00
+Nombre: Javier Bay Ribes | Puntos: -5,00
+Nombre: Sergio Domingo Burguera | Puntos: -6,00
+Nombre: David Bay Revert | Puntos: -6,00
+Nombre: Josep Maria Puig Valverde | Puntos: -6,00
+Nombre: Axel Saúl Meza Saldarriaga | Puntos: -6,00
+Nombre: Lucas Rojas Plomer | Puntos: -6,00
+Nombre: Víctor Martín Sola | Puntos: -6,00
+Nombre: Mateo Olmos Moreno | Puntos: -9,00
+=====================================================
