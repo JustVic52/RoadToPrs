@@ -1,0 +1,1 @@
+Repositorio de la herramienta de cálculo del Road To Prs (RTP). Extrae automáticamente los datos de un WCIF de una competición con RTP y compara los resultados con el formulario. Devuelve una lista rankeada de todos los participantes y sus puntaciones.
