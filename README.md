@@ -2,8 +2,10 @@ Repositorio de la herramienta de cálculo del Road To Prs (RTP). Extrae automát
 
 Comando para generar el fichero txt con el ranking: 
 
+"""
 curl -X POST "http://localhost:8080/api/predictor/process" \
            -F "competitionId=CanetdenBerenguerOpen2026" \
            -F "file=@./Descargas/pruebaRoad.csv"
+"""
 
 Repositorio creado por Víctor Martín Sola. Pendiente de integración con la AES
