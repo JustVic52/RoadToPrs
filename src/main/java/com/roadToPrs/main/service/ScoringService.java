@@ -1,4 +1,5 @@
 package com.roadToPrs.main.service;
+
 import com.roadToPrs.main.client.dto.WcifDtos.*;
 import com.roadToPrs.main.model.Models.*;
 import org.springframework.stereotype.Service;
@@ -20,32 +21,35 @@ public class ScoringService {
                     ? wcifInfo.personalBests()
                     : Collections.emptyList();
 
-            double score = 0.0;
+            double totalScore = 0.0;
+            List<PredictionDetail> details = new ArrayList<>();
 
-            // Procesar predicciones de Single
             if (poll.predictedSingles() != null) {
                 for (String eventId : poll.predictedSingles()) {
                     if (eventId == null || eventId.isBlank()) continue;
-                    score += evaluatePrediction(eventId, "single", previousPbs, compResults);
+                    PredictionDetail detail = evaluatePrediction(eventId, "single", previousPbs, compResults);
+                    details.add(detail);
+                    totalScore += detail.score();
                 }
             }
 
-            // Procesar predicciones de Average
             if (poll.predictedAverages() != null) {
                 for (String eventId : poll.predictedAverages()) {
                     if (eventId == null || eventId.isBlank()) continue;
-                    score += evaluatePrediction(eventId, "average", previousPbs, compResults);
+                    PredictionDetail detail = evaluatePrediction(eventId, "average", previousPbs, compResults);
+                    details.add(detail);
+                    totalScore += detail.score();
                 }
             }
 
-            leaderboard.add(new LeaderboardEntry(poll.name(), score));
+            leaderboard.add(new LeaderboardEntry(poll.name(), totalScore, details));
         }
 
         leaderboard.sort((a, b) -> Double.compare(b.totalScore(), a.totalScore()));
         return leaderboard;
     }
 
-    private double evaluatePrediction(String eventId, String type, List<WcifPersonalBest> previousPbs, Map<String, WcifResult> compResults) {
+    private PredictionDetail evaluatePrediction(String eventId, String type, List<WcifPersonalBest> previousPbs, Map<String, WcifResult> compResults) {
         WcifResult actualResult = compResults.get(eventId);
         Integer achievedTime = null;
 
@@ -53,29 +57,24 @@ public class ScoringService {
             achievedTime = "single".equalsIgnoreCase(type) ? actualResult.best() : actualResult.average();
         }
 
-        // Si no compitió, o el resultado fue DNF (-1), DNS (-2) o Skipped (0) -> No se cumplió el PR
         if (achievedTime == null || achievedTime <= 0) {
-            return -1.0;
+            return new PredictionDetail(eventId, type, -1.0, "DNF/DNS/No compitió");
         }
 
-        // Buscar si ya existía una marca previa en la categoría y tipo
         Optional<WcifPersonalBest> previousPb = previousPbs.stream()
                 .filter(pb -> eventId.equalsIgnoreCase(pb.eventId()) && type.equalsIgnoreCase(pb.type()))
                 .findFirst();
 
         if (previousPb.isEmpty() || previousPb.get().best() == null || previousPb.get().best() <= 0) {
-            // Nueva categoría: primer tiempo válido es siempre PR -> +1.5 puntos
-            return 1.5;
+            return new PredictionDetail(eventId, type, 1.5, "Nuevo evento / Primer PR");
         }
 
         Integer previousBest = previousPb.get().best();
 
-        // Si el tiempo conseguido es menor o igual al PR previo (incluye empate) -> +3.0 puntos
         if (achievedTime <= previousBest) {
-            return 3.0;
+            return new PredictionDetail(eventId, type, 3.0, "PR batido o igualado");
         } else {
-            // No igualó ni batió su PR previo -> -1.0 punto
-            return -1.0;
+            return new PredictionDetail(eventId, type, -1.0, "No superó el PR previo");
         }
     }
 }

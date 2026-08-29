@@ -19,12 +19,20 @@ public class Models {
     // Entrada del Ranking final
     public record LeaderboardEntry(
             String name,
-            double totalScore
+            double totalScore,
+            List<PredictionDetail> details
     ) {}
 
     public record FullPerson(
             PollEntry pollEntry,
             WcifPerson wcifInfo,
             Map<String, WcifResult> results
+    ) {}
+
+    public record PredictionDetail(
+            String eventId,
+            String type,
+            double score,
+            String reason
     ) {}
 }

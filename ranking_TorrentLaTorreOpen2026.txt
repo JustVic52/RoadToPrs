@@ -1,0 +1,358 @@
+=====================================================
+              RANKING DE PREDICCIONES                
+=====================================================
+
+Competidor: Jorge Gómez Sierr | Puntos Totales: 22,00
+Desglose de predicciones:
+  - [222 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [444 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333bf - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [skewb - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [sq1 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [222 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [444 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Darío Mas Espinosa | Puntos Totales: 13,00
+Desglose de predicciones:
+  - [222 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [444 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [skewb - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [sq1 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [222 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [444 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [555 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [333oh - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Jiaying Jiang(蒋佳颖） | Puntos Totales: 13,00
+Desglose de predicciones:
+  - [222 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333bf - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [skewb - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [222 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Jiaji Shi | Puntos Totales: 12,50
+Desglose de predicciones:
+  - [333 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [444 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333bf - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [444 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [555 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Adrián Camps | Puntos Totales: 10,00
+Desglose de predicciones:
+  - [222 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [skewb - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [222 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [444 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> +3,00 pts (PR batido o igualado)
+-----------------------------------------------------
+Competidor: Miguel Valero Olmo | Puntos Totales: 9,00
+Desglose de predicciones:
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [clock - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [222 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [555 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333bf - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> +3,00 pts (PR batido o igualado)
+-----------------------------------------------------
+Competidor: Iván Balnazá Ramírez | Puntos Totales: 8,50
+Desglose de predicciones:
+  - [444 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [sq1 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [444 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [555 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: David Bay Revert | Puntos Totales: 8,00
+Desglose de predicciones:
+  - [333 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [444 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [555 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [444 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [555 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Valeria Mas Espinosa | Puntos Totales: 7,00
+Desglose de predicciones:
+  - [222 - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [333 - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [222 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [333 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+-----------------------------------------------------
+Competidor: Uri Rodriguez Mengue | Puntos Totales: 6,00
+Desglose de predicciones:
+  - [333 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [444 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [555 - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [333oh - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [skewb - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [sq1 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [222 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [444 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [555 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [333oh - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Mateo Catalá Devesa | Puntos Totales: 6,00
+Desglose de predicciones:
+  - [222 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [clock - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [222 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [333oh - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> +3,00 pts (PR batido o igualado)
+-----------------------------------------------------
+Competidor: Elena Filiberto Chamorro | Puntos Totales: 5,50
+Desglose de predicciones:
+  - [333oh - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333bf - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [clock - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [444 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [555 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> -1,00 pts (No superó el PR previo)
+-----------------------------------------------------
+Competidor: Elena Prieto | Puntos Totales: 4,50
+Desglose de predicciones:
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [222 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+-----------------------------------------------------
+Competidor: Sergio Martínez Guijarro | Puntos Totales: 3,00
+Desglose de predicciones:
+  - [333 - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [333 - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+-----------------------------------------------------
+Competidor: Pedro Baselga Salinas | Puntos Totales: 3,00
+Desglose de predicciones:
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [clock - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [sq1 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Antonio José Piñero Ruíz | Puntos Totales: 2,00
+Desglose de predicciones:
+  - [333 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+-----------------------------------------------------
+Competidor: Javier Bay | Puntos Totales: 2,00
+Desglose de predicciones:
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Juan Carlos Aguado Seminario | Puntos Totales: 1,00
+Desglose de predicciones:
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [444 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [555 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+-----------------------------------------------------
+Competidor: Marcos Mora Prieto | Puntos Totales: 0,50
+Desglose de predicciones:
+  - [444 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333oh - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [222 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [333oh - AVERAGE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Arnau López García | Puntos Totales: 0,00
+Desglose de predicciones:
+  - [333 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [444 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [sq1 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [444 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [555 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Javier Lopez Fernandez | Puntos Totales: 0,00
+Desglose de predicciones:
+  - Sin predicciones registradas.
+-----------------------------------------------------
+Competidor: Asier Martín Poves | Puntos Totales: 0,00
+Desglose de predicciones:
+  - [555 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [555 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Mario Clemente Serrano | Puntos Totales: 0,00
+Desglose de predicciones:
+  - [222 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [444 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [222 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [333 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [444 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [555 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Celia Muñoz Baidal | Puntos Totales: -1,00
+Desglose de predicciones:
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [sq1 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Marcos Caballero Marsilla | Puntos Totales: -2,00
+Desglose de predicciones:
+  - [clock - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [sq1 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [clock - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Oscar Sánchez Najarro | Puntos Totales: -2,00
+Desglose de predicciones:
+  - [skewb - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [sq1 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Xavi Gisbert | Puntos Totales: -2,00
+Desglose de predicciones:
+  - [222 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [444 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [444 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [555 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Alex Mora | Puntos Totales: -3,00
+Desglose de predicciones:
+  - [555 - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [333bf - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Javier Casaus Rodríguez | Puntos Totales: -3,00
+Desglose de predicciones:
+  - [333 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [444 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [skewb - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [sq1 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [333 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [444 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [sq1 - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Lía Medina Ortells | Puntos Totales: -4,00
+Desglose de predicciones:
+  - [444 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [555 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333oh - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333bf - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - SINGLE] -> +3,00 pts (PR batido o igualado)
+  - [555 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [333oh - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [clock - AVERAGE] -> -1,00 pts (No superó el PR previo)
+-----------------------------------------------------
+Competidor: Asier Adell Díaz | Puntos Totales: -4,00
+Desglose de predicciones:
+  - [555 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [clock - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [222 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [555 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [333oh - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333bf - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> -1,00 pts (No superó el PR previo)
+-----------------------------------------------------
+Competidor: Víctor Manuel Araque Sánchez | Puntos Totales: -4,00
+Desglose de predicciones:
+  - [444 - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [skewb - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [222 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Andrés Mora Sanz | Puntos Totales: -4,50
+Desglose de predicciones:
+  - [222 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - SINGLE] -> +1,50 pts (Nuevo evento / Primer PR)
+  - [222 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+-----------------------------------------------------
+Competidor: Pau Tamarit | Puntos Totales: -6,00
+Desglose de predicciones:
+  - [333 - SINGLE] -> -1,00 pts (No superó el PR previo)
+  - [333bf - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [pyram - SINGLE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [333 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [444 - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [555 - AVERAGE] -> +3,00 pts (PR batido o igualado)
+  - [333oh - AVERAGE] -> -1,00 pts (No superó el PR previo)
+  - [skewb - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [pyram - AVERAGE] -> -1,00 pts (DNF/DNS/No compitió)
+  - [clock - AVERAGE] -> -1,00 pts (No superó el PR previo)
+-----------------------------------------------------
